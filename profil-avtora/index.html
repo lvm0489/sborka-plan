@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Профиль автора Sborka.AI: решения и ТЗ</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 8h20M6 16h14M6 24h8' fill='none' stroke='%23257de0' stroke-width='4.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:light;--ink:#191919;--muted:#5b5f66;--line:#e4e6ea;--soft:#f5f6f8;--accent:#1b62b5;--fall:#c3302d;
+--blue:#257de0;--orange:#f47230;--aqua:#00b894;--violet:#6a4ce2}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:3px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:10px 16px;z-index:9}
+.skip:focus{left:8px}
+.layout{display:grid;grid-template-columns:264px minmax(0,1fr);min-height:100vh}
+.side{background:var(--soft);border-right:1px solid var(--line)}
+.side-in{position:sticky;top:0;max-height:100vh;overflow:auto;padding:30px 22px}
+.up{display:inline-block;margin-bottom:12px;font-size:14px;color:var(--muted)}
+.brand{display:block;font-weight:700;color:var(--ink);text-decoration:none;line-height:1.3}
+.brand small{display:block;font-weight:400;color:var(--muted);font-size:14px}
+.menu{display:none}
+.side ul{list-style:none;margin:0;padding:0}
+.side nav{margin-top:22px}
+.side nav a{display:block;padding:7px 10px;margin:0 -10px;color:var(--ink);text-decoration:none;border-radius:6px;font-size:16px;line-height:1.35}
+.side nav a:hover{background:#e9ebef}
+.side nav a[aria-current]{background:#e1ecf9;color:#124a8c;font-weight:600}
+.side .grp{margin:16px 0 4px;font-size:13px;font-weight:600;color:var(--muted)}
+.side .toc a{font-size:14px;color:var(--muted);padding:4px 10px;margin-left:2px}
+.side .toc{margin:4px 0 8px;border-left:2px solid #d3d7de;padding-left:10px}
+main{padding:44px clamp(18px,5vw,64px) 72px;max-width:1040px;width:100%}
+h1{font-size:clamp(30px,4.6vw,46px);line-height:1.1;letter-spacing:-.022em;margin:0 0 16px;text-wrap:balance;overflow-wrap:break-word}
+h2{font-size:clamp(23px,2.6vw,28px);line-height:1.22;letter-spacing:-.012em;margin:60px 0 16px;text-wrap:balance;scroll-margin-top:20px}
+h3{font-size:19px;margin:32px 0 10px}
+p,main ul,main ol,blockquote{max-width:70ch}
+main li{margin:6px 0}
+main li>ul,main li>ol{margin:6px 0 10px}
+main ul,main ol{padding-left:1.3em}
+.lead{font-size:clamp(18px,2vw,21px);line-height:1.5;color:#33373d;max-width:62ch;margin:0 0 30px}
+blockquote{margin:20px 0;padding:14px 18px;background:var(--soft);border-radius:8px}
+blockquote p{margin:0}
+code{font:.88em/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--soft);padding:2px 5px;border-radius:4px;overflow-wrap:anywhere}
+.task{color:var(--muted);white-space:nowrap;font-size:.9em}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.scroll{overflow-x:auto;margin:20px 0 26px;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:15.5px;line-height:1.45;font-variant-numeric:tabular-nums}
+th{text-align:left;font-weight:600;color:var(--muted);font-size:14px;vertical-align:bottom}
+th,td{padding:10px 18px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th:last-child,td:last-child{padding-right:0}
+li .scroll{margin:12px 0 18px}
+.dates th:first-child,.dates td:first-child{width:150px;white-space:nowrap}
+figure{margin:28px 0 34px}
+figcaption{color:var(--muted);font-size:15px;max-width:70ch;margin-top:10px}
+/* интерактивный график */
+.pos h2{margin-top:0}
+.legend{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0 0 6px;padding:0;list-style:none;font-size:15px;max-width:none}
+.legend li{margin:0;display:flex;align-items:center;gap:8px}
+.legend b{width:20px;height:3px;border-radius:2px;flex:none}
+.plot{position:relative;touch-action:pan-y;min-height:300px}
+.plot svg{display:block;width:100%;overflow:visible}
+.plot text{font-family:inherit;font-size:13px;fill:var(--muted)}
+.plot .lbl{fill:var(--ink);font-weight:600}
+.tip{position:absolute;top:0;left:0;pointer-events:none;background:#fff;border:1px solid #cfd3da;border-radius:8px;padding:9px 12px;font-size:14px;line-height:1.45;box-shadow:0 4px 14px rgba(20,28,40,.12);white-space:nowrap;visibility:hidden}
+.tip b{display:block}
+.tip span{display:flex;align-items:center;gap:7px}
+.tip i{width:12px;height:3px;border-radius:2px}
+details{margin:14px 0}
+summary{cursor:pointer;color:var(--accent);font-size:15px}
+/* главная */
+dl.facts{margin:0;display:grid;grid-template-columns:180px minmax(0,1fr);border-top:1px solid var(--line);max-width:860px}
+dl.facts dt,dl.facts dd{padding:14px 0;margin:0;border-bottom:1px solid var(--line)}
+dl.facts dt{font-weight:600}
+.stages{list-style:none;padding:0!important;max-width:none!important;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px;margin:0 0 8px}
+.stages li{margin:0;border-top:4px solid var(--blue);padding-top:12px;font-size:15.5px;line-height:1.45}
+.stages li.down{border-color:var(--fall)}
+.stages li.exp{border-color:var(--violet)}
+.stages time{display:block;color:var(--muted);font-size:14px}
+.stages a{font-weight:600;display:inline-block;margin:2px 0 4px}
+/* таймлайн */
+.plot text.st{fill:var(--ink);font-weight:600;font-size:13px}
+.plot a:hover .st{text-decoration:underline}
+.note{color:var(--muted);font-size:14px;margin-top:24px}
+dl.facts dd ul{margin:0;padding-left:1.1em}dl.facts dd li:first-child{margin-top:0}
+/* схемы */
+.pager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 30px;margin-top:64px;padding-top:22px;border-top:1px solid var(--line);max-width:860px}
+.pager a:last-child:not(:first-child){margin-left:auto;text-align:right}
+footer{margin-top:34px;color:var(--muted);font-size:14px;max-width:70ch}
+@media (max-width:900px){
+ .layout{display:block}
+ .side{border-right:0;border-bottom:1px solid var(--line)}
+ .side-in{position:static;max-height:none;padding:12px 18px;display:grid;grid-template-columns:1fr auto;align-items:center}
+ .brand small{display:none}
+ .up{grid-column:1/-1;margin-bottom:4px;padding:6px 0}
+ .js .menu{display:inline-block;font:inherit;font-size:16px;min-height:44px;padding:0 16px;border:1px solid #c6cbd3;border-radius:8px;background:#fff;color:var(--ink)}
+ .side nav{grid-column:1/-1;margin:10px 0 6px}
+ .js .side nav:not(.open){display:none}
+ .side nav a{padding:11px 10px}
+ .side .toc{display:none}
+ main{padding-top:28px}
+ h2{margin-top:46px}
+ .stages{grid-template-columns:1fr}
+ .events{columns:1}
+ .scroll table{min-width:620px}
+ .scroll .dates{min-width:0}
+ .dates th:first-child,.dates td:first-child{width:104px;white-space:normal;padding-right:12px}
+ li .scroll table{min-width:420px}
+}
+@media (max-width:620px){
+ .tl>li{grid-template-columns:1fr}
+ .tl .when{padding:0 0 4px 16px;border-left:4px solid var(--c)}
+ .tl>li>div{padding-left:16px}
+ .tl li li{grid-template-columns:1fr;gap:0}
+ dl.facts{grid-template-columns:1fr}
+ dl.facts dt{border-bottom:0;padding-bottom:0}
+ dl.facts dd{padding-top:2px}
+ .toclist li,.dict,.src{grid-template-columns:1fr}
+}
+@media print{.side,.pager{display:none}.layout{display:block}}
+
+/* дополнения к стилю образца */
+.layout>*,.view{min-width:0}
+.side nav a{overflow-wrap:break-word}
+.side .toc{display:none}
+.side li.on>.toc{display:block}
+.view .note a{color:inherit}
+.js .view:not(.on){display:none}
+h1:focus{outline:0}
+main{max-width:1120px}
+.stages.three{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:8px}
+.stages li.aq{border-color:var(--aqua)}
+.n{text-align:right;white-space:nowrap}
+th.n button{font:inherit;color:inherit;background:none;border:0;padding:8px 0;margin:-8px 0;cursor:pointer;text-decoration:underline dotted;text-underline-offset:4px}
+th[aria-sort=descending] button{color:var(--ink);text-decoration:none}
+th[aria-sort=descending] button:after{content:" ↓"}
+.sum td:first-child{min-width:140px}
+.sum td:nth-child(2){min-width:170px}
+.sum td:last-child{min-width:200px}
+.sum td.n{min-width:52px}.sum td.n:nth-child(4),.sum td.n:nth-child(5){width:112px;min-width:112px;white-space:normal}
+.bar{display:block;height:4px;border-radius:2px;background:var(--blue);margin:7px 0 0 auto}
+.more{font-size:14px}
+tr.me td{background:#eef5fd}
+tr.me td:first-child{box-shadow:-10px 0 0 #eef5fd}
+.plan td:first-child{width:34px;color:var(--muted);font-weight:600}
+.plan td:nth-child(2){width:42%;font-weight:600}
+.plan td:nth-child(4){width:160px}
+.wide td:first-child{width:150px;font-weight:600}
+.wide td:last-child{width:28%}
+tr:target td{background:#fff6d6}
+tr[id]{scroll-margin-top:60px}
+dl.facts{margin-bottom:8px}
+dl.facts dd{overflow-wrap:break-word}
+dl.facts dd ol{margin:0;padding-left:1.3em}
+.view>h1+h2{margin-top:36px}.view>h1+dl.facts{margin-top:32px}
+@media (max-width:900px){.stages.three{grid-template-columns:1fr}.side li.on>.toc{display:none}.scroll table.sum{min-width:860px}.scroll table.plan,.scroll table.wide{min-width:760px}}
+.stg{font-size:15px;margin:10px 0 0;padding-left:1.4em}
+@media (max-width:620px){.plot text{font-size:12px}}
+.step{border-top:1px solid var(--line,#dfe2e7);padding-top:22px;margin-top:26px;scroll-margin-top:20px}
+.step h3{display:flex;gap:12px;margin:0 0 10px}.step h3 span{color:var(--muted);min-width:1.4em}
+.step ol{margin:0;padding-left:1.3em}.step li+li{margin-top:5px}.step pre{overflow:auto;font-size:14px;line-height:1.45;background:#f4f5f7;padding:12px 14px;border-radius:6px;margin:10px 0 0}
+code{font-size:.92em;overflow-wrap:anywhere}
+td small{color:var(--muted);font-size:14px}
+.dub td:nth-child(3){width:90px}.dub td:nth-child(-n+2){width:32%}
+.ctr td:nth-child(4){min-width:130px}.ctr td:last-child{min-width:260px}
+.flt{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 14px}
+.flt button,.flt input{font:inherit;font-size:16px;padding:8px 12px;border:1px solid #b9bec7;border-radius:6px;background:#fff;color:inherit}
+.flt button{cursor:pointer}.flt button[aria-pressed=true]{background:#1b62b5;border-color:#1b62b5;color:#fff}
+.flt input{flex:1 1 200px;min-width:0}.flt output{color:var(--muted);font-size:15px}
+.txt td:last-child{min-width:190px}
+.view details{margin:0 0 12px}.view summary{cursor:pointer}
+@media (max-width:900px){.scroll table.dub,.scroll table.ctr,.scroll table.txt{min-width:760px}}
+@media print{.js .view:not(.on){display:block}}
+
+/* карточка автора */
+.side .toc{display:block}
+.prob td:first-child{width:34px;color:var(--muted);font-weight:600}
+.prob td:nth-child(2),.prob td:nth-child(3){width:39%}
+.prob td:last-child{min-width:130px}
+.tpl td:first-child{width:220px}
+.mocks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin:20px 0}
+.mocks figure{margin:0}
+.mocks figcaption{font-weight:600;margin:0 0 10px;font-size:16px}
+.card{border:1px solid var(--line);border-radius:12px;padding:22px;font-size:15px;line-height:1.45}
+.card .top{display:flex;gap:16px;align-items:center}
+.ava{flex:none;width:72px;height:72px;border-radius:50%;background:#dbe8f8;color:#124a8c;display:grid;place-items:center;font-size:30px;font-weight:700}
+.card .nm{font-size:22px;font-weight:700;line-height:1.2}
+.card .role{color:var(--muted)}
+.card p{margin:14px 0 0}
+.card .row{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:14px}
+.card .lk{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.card .tag{background:var(--soft);border:1px solid var(--line);border-radius:6px;padding:3px 9px;font-size:14px}
+.card .st b{display:block;font-size:19px}
+.card .st span{color:var(--muted);font-size:14px}
+.card .tabs{display:flex;gap:18px;border-bottom:1px solid var(--line);margin-top:20px}
+.card .tabs span{padding:6px 0;color:var(--muted)}
+.card .tabs .on{color:var(--ink);font-weight:600;border-bottom:3px solid var(--blue)}
+.card .it{padding:10px 0;border-bottom:1px solid var(--line)}
+.card .it:last-child{border:0;padding-bottom:0}
+pre{overflow:auto;font-size:14px;line-height:1.45;background:#f4f5f7;padding:14px 16px;border-radius:6px}
+pre code{font-size:1em;overflow-wrap:normal}
+.chk{list-style:none;padding-left:0!important}
+.chk li{padding-left:28px;position:relative}
+.chk li:before{content:"";position:absolute;left:0;top:.35em;width:15px;height:15px;border:2px solid #9aa1ac;border-radius:4px}
+@media (max-width:900px){.side .toc{display:block}.scroll table.prob,.scroll table.fld{min-width:760px}}
+@media (max-width:760px){.mocks{grid-template-columns:1fr}}
+</style>
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<div class="layout">
+<header class="side"><div class="side-in">
+<a class="brand" href="#main">Sborka.AI<small>профиль автора</small></a>
+<button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav">Разделы</button>
+<nav id="nav" aria-label="Разделы"><ul><li class="grp">Для согласования</li><li><a href="#main">Главное</a></li><li><a href="#problems">Проблемы и решения</a></li><li><a href="#mock">Вид карточки</a></li><li><a href="#order">Порядок работ</a></li><li class="grp">Для разработки</li><li><a href="#fields">Структура карточки</a></li><li><a href="#spec">ТЗ программисту</a><ul class="toc"><li><a href="#spec-1">Ошибки</a></li><li><a href="#spec-2">Поля</a></li><li><a href="#spec-3">Вывод карточки</a></li><li><a href="#spec-4">Title и description</a></li><li><a href="#spec-5">Микроразметка</a></li><li><a href="#spec-6">Индексация</a></li></ul></li><li><a href="#accept">Приёмка</a></li><li class="grp">Справка</li><li><a href="#data">Данные проверки</a></li><li><a href="#others">Как сделано у других</a></li></ul></nav>
+</div></header>
+<main id="main">
+<h1>Профиль автора на Сборка.AI: проблемы, решения и ТЗ</h1>
+<p class="lead">Предлагаю сделать из профиля автора полноценную страницу: кто автор, о чём пишет и где его ещё найти. Если возражений нет, передаём ТЗ в разработку.</p>
+<dl class="facts">
+<dt>Задача</dt><dd><a href="https://project.directline.media/project/412950/23688616/">Проработать карточку профиля автора</a> в Worksection</dd>
+<dt>Сейчас</dt><dd>В профиле имя, цифры и список статей. Описание есть у 4 авторов из 58. <a href="https://sborka.ai/u/aineuro-tools-ru">Пример страницы</a></dd>
+<dt>Что меняем</dt><dd>Добавляем специализацию, сайт и соцсети, темы и новости автора, исправляем SEO-часть.</dd>
+<dt>Что согласовать</dt><dd>Восемь решений в <a href="#problems">таблице</a> и <a href="#mock">вид карточки</a>. ТЗ ниже нужно программисту.</dd>
+</dl>
+
+<h2 id="problems">Проблемы и решения</h2>
+<div class="scroll"><table class="prob"><thead><tr><th scope="col">№</th><th scope="col">Проблема</th><th scope="col">Решение</th><th scope="col">Кто делает</th></tr></thead><tbody><tr><td>1</td><td>По профилю непонятно, кто автор. Описание есть у 4 из 58</td><td>Добавляем поле «Специализация». Собираем описания у авторов, у которых от трёх статей, их 25</td><td>Программист, редакция</td></tr><tr><td>2</td><td>В <a href="https://sborka.ai/rules">правилах для авторов</a> обещаны ссылки на их проекты, но в профилях ссылок нет</td><td>Добавляем сайт, Telegram, VK, YouTube и GitHub. Всем ссылкам автоматически ставим <code>nofollow</code></td><td>Программист</td></tr><tr><td>3</td><td>Профиль без описания выглядит пустым</td><td>Темы и статистику собираем автоматически. Незаполненные блоки не показываем</td><td>Программист</td></tr><tr><td>4</td><td>Новости не попадают в профиль. У <a href="https://sborka.ai/u/timur-bondarenko">Тимура Бондаренко</a> 20 новостей, а в профиле «0 статей», и страница закрыта от индексации</td><td>Выводим новости отдельной вкладкой, учитываем их в счётчиках и индексации</td><td>Программист</td></tr><tr><td>5</td><td>Description шаблонный: «Профиль {имя}»</td><td>Собираем title и description из специализации, описания и тем автора</td><td>Программист</td></tr><tr><td>6</td><td>У профилей нет микроразметки. «Редакция проекта» в новостях размечена как организация, в статьях как человек</td><td>Добавляем разметку ProfilePage. «Редакция проекта» и aineuro-tools.ru везде организации, остальные люди</td><td>Программист</td></tr><tr><td>7</td><td>Профилей нет в sitemap</td><td>Добавляем отдельный sitemap, только с авторами, у которых есть публикации</td><td>Программист</td></tr><tr><td>8</td><td>С новыми полями появится риск спама</td><td>Описание и ссылки видны только после первой публикации, модератор смотрит их вместе с ней. Дальнейшие правки выходят сразу, их можно скрыть</td><td>Программист, модераторы</td></tr></tbody></table></div>
+
+<h2 id="mock">Как будет выглядеть карточка</h2>
+<p>Имя, цифры и тексты в макете условные. Макет показывает состав и порядок блоков, а не финальный дизайн.</p>
+<div class="mocks"><figure><figcaption>Автор заполнил всё</figcaption><div class="card"><div class="top"><div class="ava">А</div><div><div class="nm">Анна Примерова</div><div class="role">Промпт-инженер</div></div></div><p>Пишу инструкции по генерации фото и видео. Проверяю промпты на своих задачах и показываю, что получилось.</p><div class="row"><span class="lk">site.ru</span><span class="lk">Telegram</span><span class="lk">VK</span></div><div class="row"><span class="tag">Изображения</span><span class="tag">Видео</span><span class="tag">ChatGPT</span></div><div class="row"><div class="st"><b>12</b><span>статей</span></div><div class="st"><b>20</b><span>новостей</span></div><div class="st"><b>3 400</b><span>просмотров</span></div></div><div class="role" style="margin-top:10px">На Сборке с марта 2026</div><div class="tabs"><span class="on">Статьи</span><span>Новости</span></div><div class="it">Заголовок первой статьи</div><div class="it">Заголовок второй статьи</div></div></figure>
+<figure><figcaption>Автор ничего не заполнил</figcaption><div class="card"><div class="top"><div class="ava">А</div><div><div class="nm">Анна Примерова</div></div></div><div class="row"><span class="tag">Изображения</span><span class="tag">Видео</span><span class="tag">ChatGPT</span></div><div class="row"><div class="st"><b>3</b><span>статьи</span></div><div class="st"><b>900</b><span>просмотров</span></div></div><div class="role" style="margin-top:10px">На Сборке с марта 2026</div><div class="tabs"><span class="on">Статьи</span></div><div class="it">Заголовок первой статьи</div><div class="it">Заголовок второй статьи</div></div></figure></div>
+
+<h2 id="order">Порядок работ</h2>
+<ol><li>Программист исправляет ошибку с новостями, добавляет поля, новую карточку и SEO-часть.</li>
+<li>SEO проверяет результат по <a href="#accept">списку приёмки</a>.</li>
+<li>Редакция собирает описания и ссылки у 25 авторов.</li></ol>
+
+<h2 id="fields">Структура карточки</h2>
+<p>Блоки идут на странице в этом порядке. Пустой блок не выводится вместе с подписью.</p>
+<div class="scroll"><table class="fld"><thead><tr><th scope="col">Блок</th><th scope="col">Кто заполняет</th><th scope="col">Правила</th><th scope="col">Если пусто</th></tr></thead><tbody><tr><td>Аватар</td><td>Автор</td><td>JPG, PNG или WebP</td><td>Первая буква имени на цветном фоне</td></tr><tr><td>Имя, H1</td><td>Автор</td><td>До 30 символов, обязательное</td><td>Не бывает</td></tr><tr><td>Специализация</td><td>Автор</td><td>До 60 символов, одна строка: «Промпт-инженер»</td><td>Не выводим</td></tr><tr><td>Описание</td><td>Автор</td><td>До 300 символов, без ссылок и HTML</td><td>Не выводим</td></tr><tr><td>Сайт</td><td>Автор</td><td>Одна ссылка, показываем домен</td><td>Не выводим</td></tr><tr><td>Соцсети</td><td>Автор</td><td>Telegram, VK, YouTube, GitHub: по одной ссылке, иконками</td><td>Не выводим</td></tr><tr><td>Темы</td><td>Автоматически</td><td>До 5 самых частых тегов из материалов автора, ссылками на <code>/tags/…</code></td><td>Не выводим</td></tr><tr><td>Статистика</td><td>Автоматически</td><td>Статьи, новости, просмотры, «На Сборке с {месяц год}» по первой публикации</td><td>Нулевые счётчики не выводим</td></tr><tr><td>Материалы</td><td>Автоматически</td><td>Вкладки «Статьи» и «Новости», новые сверху, по 20 на страницу</td><td>Одна вкладка: без переключателя. Нет материалов: «Публикаций пока нет»</td></tr><tr><td>Галочка «Организация»</td><td>Администратор</td><td>Меняет тип в микроразметке, на странице не видна</td><td>Человек</td></tr></tbody></table></div>
+
+<h2 id="spec">ТЗ программисту</h2>
+<p>Страницы: <code>https://sborka.ai/u/{slug}</code>. Адреса профилей не меняем.</p>
+<h3 id="spec-1">1. Исправить ошибки</h3>
+<ul><li>Учитывать в профиле новости автора: в списке, счётчиках, просмотрах и правиле индексации.</li><li>Отдавать аватар в исходном HTML обычным <code>&lt;img&gt;</code> с <code>alt=&quot;{Имя}&quot;</code>.</li><li>Брать тип автора в разметке статей и новостей по галочке «Организация». У редакции везде должно быть Organization.</li></ul>
+<h3 id="spec-2">2. Поля в личном кабинете и админке</h3>
+<ul><li>Добавить специализацию, сайт, Telegram, VK, YouTube и GitHub. Описание и аватар оставить, у описания поставить лимит 300 символов. Рядом с текстовыми полями показывать остаток символов.</li><li>Принимать только ссылки с <code>https://</code> или <code>http://</code>. Для соцсетей проверять домен: t.me, vk.com, youtube.com, github.com.</li><li>Описание, специализацию и ссылки показывать, когда у автора есть хотя бы одна публикация. Модератор проверяет их вместе с первой статьёй или новостью. Следующие правки выходят сразу, в админке есть список изменённых профилей и кнопка «Скрыть».</li><li>В админке добавить галочку «Организация», по умолчанию выключена.</li><li>Для новых имён: до 30 символов, без ссылок, доменов, почты, телефона и символа @, не из одних цифр. Существующие имена не трогать.</li></ul>
+<h3 id="spec-3">3. Вывод карточки</h3>
+<ul><li>Собрать блоки по таблице <a href="#fields">«Структура карточки»</a>.</li><li>Внешние ссылки открывать в новой вкладке, всем автоматически ставить <code>rel=&quot;nofollow ugc noopener&quot;</code>. Ссылки прямые, без редиректа.</li><li>Общие теги вроде «искусственный интеллект» не выводить в темах. Список исключений хранить в админке.</li><li>Вторую и следующие страницы списка открывать по адресу <code>?page=N</code> обычными ссылками <code>&lt;a href&gt;</code>.</li></ul>
+<h3 id="spec-4">4. Title и description</h3>
+<div class="scroll"><table class="tpl"><thead><tr><th scope="col">Случай</th><th scope="col">Шаблон</th></tr></thead><tbody><tr><td>Title, есть специализация</td><td><code>{Имя}, {специализация} – автор Сборка.AI</code></td></tr><tr><td>Title, нет специализации</td><td><code>{Имя} – автор Сборка.AI: статьи о нейросетях</code></td></tr><tr><td>Title, организация</td><td><code>{Название} на Сборка.AI: статьи и новости о нейросетях</code></td></tr><tr><td>Description, есть описание</td><td><code>{Имя} – автор Сборка.AI. {Описание} Публикаций: {число}.</code></td></tr><tr><td>Description, нет описания</td><td><code>Материалы автора {Имя} на Сборка.AI. Темы: {тема 1}, {тема 2}, {тема 3}. Публикаций: {число}.</code></td></tr><tr><td>Description, нет описания и тем</td><td><code>Материалы автора {Имя} на Сборка.AI. Публикаций: {число}.</code></td></tr></tbody></table></div>
+<ul><li>Описание в шаблоне обрезать до 110 символов по границе слова, в конце ставить точку или многоточие.</li><li>«Публикаций» считает статьи и новости вместе.</li><li>Для организации в description писать <code>{Название} на Сборка.AI</code> вместо «автор».</li><li>На страницах списка со второй добавлять в конец title <code>– страница {N}</code>.</li><li><code>og:title</code> и <code>og:description</code> повторяют title и description, <code>og:type</code> равен <code>profile</code>.</li></ul>
+<h3 id="spec-5">5. Микроразметка</h3>
+<p>Вывести JSON-LD в исходном HTML на первой странице профиля. Поля без данных не выводить совсем, пустые строки не оставлять.</p>
+<pre tabindex="0"><code>{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "@id": "https://sborka.ai/u/{slug}#profilepage",
+  "url": "https://sborka.ai/u/{slug}",
+  "name": "{title страницы}",
+  "inLanguage": "ru-RU",
+  "dateCreated": "{дата регистрации, ISO 8601}",
+  "dateModified": "{дата последнего изменения профиля, ISO 8601}",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://sborka.ai/u/{slug}#author",
+    "name": "{Имя}",
+    "url": "https://sborka.ai/u/{slug}",
+    "image": "{полный адрес аватара}",
+    "description": "{Описание}",
+    "jobTitle": "{Специализация}",
+    "sameAs": ["{сайт}", "{Telegram}", "{VK}"],
+    "agentInteractionStatistic": {
+      "@type": "InteractionCounter",
+      "interactionType": "https://schema.org/WriteAction",
+      "userInteractionCount": 23
+    }
+  }
+}</code></pre>
+<ul><li>Для организации <code>mainEntity</code> получает тип <code>Organization</code>, поле <code>jobTitle</code> не выводится.</li><li>В <code>userInteractionCount</code> подставлять число статей и новостей.</li><li>В разметку статей и новостей добавить в <code>author</code> тот же <code>@id</code>.</li><li>Состав полей сверен со <a href="https://developers.google.com/search/docs/appearance/structured-data/profile-page">справкой Google по ProfilePage</a>.</li></ul>
+<h3 id="spec-6">6. Индексация и sitemap</h3>
+<ul><li>Есть хотя бы одна опубликованная статья или новость: профиль открыт.</li><li>Нет публикаций: <code>noindex, follow</code>, код ответа 200. Правило уже работает, нужно только учесть новости.</li><li>Статус меняется сам при первой публикации и при снятии последней.</li><li>Canonical ведёт на саму страницу, у страниц списка на свой <code>?page=N</code>.</li><li>Добавить <code>/sitemaps/authors.xml</code> только с открытыми профилями, без страниц <code>?page=N</code>, и подключить его в общий sitemap.</li><li>Профили в robots.txt не закрывать.</li></ul>
+<h3 id="spec-later">Вторая очередь</h3>
+<p>В эту задачу не входят обложка профиля, подписки, промпты и подборки автора, общая страница авторов.</p>
+
+<h2 id="accept">Приёмка</h2>
+<ul class="chk"><li><a href="https://sborka.ai/u/aineuro-tools-ru">aineuro-tools.ru</a>: без описания и ссылок страница выглядит цельной, темы собраны автоматически.</li><li><a href="https://sborka.ai/u/maks-nesin">Макс Несин</a>: описание попало в карточку, description и разметку.</li><li><a href="https://sborka.ai/u/timur-bondarenko">Тимур Бондаренко</a>: видны 20 новостей, <code>noindex</code> снят, профиль есть в sitemap.</li><li><a href="https://sborka.ai/u/redaktsiya-proekta">Редакция проекта</a>: тип Organization в профиле, статьях и новостях, страницы списка открываются.</li><li><a href="https://sborka.ai/u/polly">polly</a>: публикаций нет, <code>noindex, follow</code> на месте, в sitemap профиля нет.</li><li>Тестовый профиль со всеми полями: описание и ссылки появились после первой публикации, у ссылок стоит <code>nofollow ugc</code>, кнопка «Скрыть» работает.</li><li>Разметка проходит <a href="https://search.google.com/test/rich-results">проверку Google</a> и <a href="https://validator.schema.org/">валидатор Schema.org</a> без ошибок.</li><li>На телефоне имя, описание и ссылки не выходят за край экрана.</li></ul>
+
+<h2 id="data">Данные проверки</h2>
+<p>Проверены все 616 адресов из sitemap статей и новостей и 86 профилей, на которые ведут эти страницы. У 58 профилей есть статьи, у 28 счётчик показывает ноль. Дата проверки: 29.12.2026.</p>
+<div class="scroll"><table class=""><thead><tr><th scope="col">Что проверили</th><th scope="col">Результат</th></tr></thead><tbody><tr><td>Описание</td><td>Есть у 4 из 58</td></tr><tr><td>Аватар</td><td>Есть у 49 из 58, но подгружается скриптом: в исходном HTML картинки нет</td></tr><tr><td>Число статей</td><td>У 26 авторов одна статья, у 25 три и больше</td></tr><tr><td>Микроразметка профиля</td><td>Нет ни у одного</td></tr><tr><td>Индексация</td><td>Правило учитывает только статьи: 58 профилей со статьями открыты, 28 без статей закрыты через <code>noindex, follow</code></td></tr><tr><td>Sitemap</td><td>Профилей в нём нет</td></tr><tr><td>Тип редакции в разметке</td><td>В 383 новостях Organization, в 16 статьях Person</td></tr></tbody></table></div>
+
+<h2 id="others">Как сделано у других</h2>
+<p>За основу берём Коннект: там уже работают сайт в профиле, микроразметка, правила индексации и фильтр имён. Description у него брать не стоит, он одинаковый у всех.</p>
+<div class="scroll"><table class=""><thead><tr><th scope="col">Площадка</th><th scope="col">Что есть в профиле</th><th scope="col">Что берём</th></tr></thead><tbody><tr><td><a href="https://www.directline.pro/connect/user/supportblaberai/">Коннект</a></td><td>Обложка, аватар, описание, сайт, счётчики, подписка, микроразметка</td><td>Сайт, разметку, правила индексации, фильтр имён</td></tr><tr><td><a href="https://habr.com/ru/users/Boomburum/">Хабр</a></td><td>Должность в title, число публикаций в description</td><td>Специализацию в title, счётчик в description</td></tr><tr><td><a href="https://vc.ru/id1">vc.ru</a></td><td>ProfilePage с датами и счётчиками, дата регистрации</td><td>Даты в разметке</td></tr><tr><td><a href="https://dev.to/ben">DEV</a></td><td>Описание, сайт, дата регистрации, соцсети в <code>sameAs</code></td><td>Соцсети в <code>sameAs</code></td></tr><tr><td><a href="https://airanking.ru/authors/andrei-kalashnikov">AI-RATING</a></td><td>Специализация, почта, Telegram, статьи. Разметки нет</td><td>Специализацию под именем</td></tr><tr><td><a href="https://plaan.ai/author/nessteu/">Plaan</a></td><td>Только имя и статьи</td><td>Ничего</td></tr><tr><td><a href="https://neiroai.ru/avtory">NeiroAI</a></td><td>Общая страница авторов</td><td>Идею на вторую очередь</td></tr></tbody></table></div>
+</main>
+</div>
+<script>
+{const nav=document.getElementById('nav'),btn=document.getElementById('menu');
+btn.addEventListener('click',()=>btn.setAttribute('aria-expanded',nav.classList.toggle('open')));
+nav.addEventListener('click',e=>{if(e.target.closest('a')){nav.classList.remove('open');btn.setAttribute('aria-expanded','false')}});}
+</script>
+</body>
+</html>
